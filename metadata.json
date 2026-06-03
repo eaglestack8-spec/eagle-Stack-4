@@ -1,0 +1,6 @@
+{
+  "name": "3D Church Website",
+  "description": "A modern, premium church website with an aurora-inspired color theme, glassmorphic UI, and interactive 3D elements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
